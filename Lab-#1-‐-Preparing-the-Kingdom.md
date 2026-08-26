@@ -54,7 +54,8 @@ sysmon.exe -c
 ### Verify Log Collection:
 Ensure that Sysmon is generating logs by checking the Windows Event Viewer:
 Navigate to Applications and Services Logs > Microsoft > Windows > Sysmon/Operational.
-Confirm that the logs are being collected and include process creation and network connections. This can be done by performing the following:
+Confirm that the logs are being collected and include process creation and network connections.  
+This can be done by performing the following:  
 Opening Notepad  
 Ping goog.com  
 
@@ -84,3 +85,22 @@ Log in using the credentials generated during the setup.
 ## Deliverable #3 - Provide proof of Velociraptor running on the Ubuntu server.  
 <img width="1631" height="936" alt="image" src="https://github.com/user-attachments/assets/8ea04001-a159-42e9-b95c-d4197187d735" />
   
+# Part 4: Deploy Velociraptor Agents  
+In the final part, you will deploy Velociraptor agents to all Windows VMs in the GOAD environment. These agents will connect back to the Velociraptor server, enabling endpoint monitoring and response. This step ensures you can collect and analyze forensic data from each Windows machine, completing the monitoring and analysis setup.  
+### Download the Velociraptor Agent:  
+From the Velociraptor web interface, generate an agent for Windows by navigating to the Server Artifacts section and creating a New Collection.  
+Specify the server address and download the pre-configured agent binary.  
+Keep all settings defualt here   
+<img width="1340" height="838" alt="image" src="https://github.com/user-attachments/assets/4dd2efad-525f-47a4-af66-04778bbad9a5" />  
+If the review tab looks like this then click launch.  
+Next click on the collection and select "Uploaded Files"
+# currently stopped here  
+### Install the Agent:  
+Copy the agent to each Windows VM.  
+Run the agent installer as Administrator using the following command:  
+velociraptor.exe --config client.config.yaml  
+### Verify Agent Connection:  
+Check the Velociraptor web interface to confirm that all Windows VMs have connected and are reporting data.  
+Test by running a basic query from the interface (e.g., list processes).  
+
+## Deliverable #4 - Provide proof that the Velociraptor agent has been installed on all of the Windows systems.  

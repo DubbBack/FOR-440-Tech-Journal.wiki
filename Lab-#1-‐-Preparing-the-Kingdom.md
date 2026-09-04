@@ -31,15 +31,20 @@ Creds: champuser and Ch@mpl@1n!26
 # Part 2: Install Sysmon and Configure Logging  
 In this part, you will install Sysmon (System Monitor) on all Windows systems in your environment. Sysmon provides detailed logs of system activity, including process creation, network connections, and file changes. By setting up Sysmon, you’ll gain visibility into system behaviors, which is essential for identifying suspicious activities and conducting forensic analysis. You are required to use Sysmon Config Pusher to simplify the deployment of Sysmon configurations across multiple systems.  
 
+Windows Devices in my Environment:  
+DC01  
+DC02  
+DC03  
+SRV02  
+SRV03  
+Win11  
+
 ### Download Sysmon:  
-Visit the official Sysinternals page:  
-[downloads/sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)
- 
-Download the Sysmon executable and the Sysmon Configuration file:  
-Use this recommended configuration: [Sysmon Config](https://raw.githubusercontent.com/olafhartong/sysmon-modular/master/sysmonconfig.xml).  
-### Download Sysmon Config Pusher  
-Sysmon Config Pusher can be downloaded from here: https://github.com/LaresLLC/SysmonConfigPusher/releases  
-For our class we will be using the Sysmon configuration found here: [configuration](https://raw.githubusercontent.com/olafhartong/sysmon-modular/master/sysmonconfig.xml)  
+Visit the official Sysinternals page:    
+Download the Sysmon Executable and Config File:  
+[downloads/sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)  
+For our class we will be using the Sysmon configuration found here:  
+[configuration](https://raw.githubusercontent.com/olafhartong/sysmon-modular/master/sysmonconfig.xml)   
 
 In general, Sysmon could be installed using the steps below, but the Sysmon Configuration Pusher makes it much easier to deploy Sysmon and different configurations! The steps below are just for your reference!  
 ### Install Sysmon:  

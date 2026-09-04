@@ -51,10 +51,10 @@ In general, Sysmon could be installed using the steps below, but the Sysmon Conf
 Copy the Sysmon executable and configuration file to each Windows VM.  
 Open a Command Prompt or PowerShell as Administrator.  
 Run the following command to install Sysmon with the configuration file:  
-sysmon.exe -accepteula -i sysmonconfig-export.xml  
+C:\User\champuser\Sysmon.exe -accepteula -i C:\User\champuser\sysmon_config_file.xml  
 
 Verify the installation by running:  
-sysmon.exe -c  
+sysmon.exe  
 
 ### Verify Log Collection:
 Ensure that Sysmon is generating logs by checking the Windows Event Viewer:
@@ -65,6 +65,7 @@ Opening Notepad
 Ping goog.com  
 
 ## Deliverable #2 - Show proof that you have successfully installed Sysmon on all Windows Systems and that you have verified that the Sysmon logging is working correctly.
+<img width="977" height="635" alt="image" src="https://github.com/user-attachments/assets/2a128337-f8aa-43ae-a893-aa2fc940cc07" />  
 
 # Part 3: Installing and Configuring Velociraptor  
 This section involves setting up Velociraptor on the Ubuntu VM as a server. Velociraptor is a powerful open-source digital forensics and incident response tool. By installing and configuring it, you’ll establish a central platform to monitor and collect forensic data from endpoints in your environment.  

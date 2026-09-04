@@ -109,4 +109,16 @@ velociraptor.exe --config client.config.yaml
 Check the Velociraptor web interface to confirm that all Windows VMs have connected and are reporting data.  
 Test by running a basic query from the interface (e.g., list processes).  
 
+Open https://10.2.10.210:8889/app/index.html  
+In the Velociraptor web GUI, go to Server Artifacts.  
+Start a new collection using:  
+Server.Utils.CreateMSI  
+Leave the defaults, keep 32-bit MSI off, and leave CustomConfig blank so it uses the current client configuration.  
+Click Review → Launch.   
+
+Open https://10.2.10.210:8889/app/index.html  
+Login and go to Server Artifacts and download vfs_path to each Windows VM  
+Run the following command as an administrator:  
+msiexec /i "C:\Users\champuser\Downloads\Org__root__velociraptor-v0.77.2-windows-amd64.msi"  
+
 ## Deliverable #4 - Provide proof that the Velociraptor agent has been installed on all of the Windows systems.  

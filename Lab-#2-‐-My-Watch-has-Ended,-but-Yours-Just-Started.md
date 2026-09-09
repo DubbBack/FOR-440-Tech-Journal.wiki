@@ -19,7 +19,7 @@ mkdir ~/traffic
 ```
 Using your Kali system: Copying the file from kali to Linux (spaces added to make cmd clear):
 ```
-scp     extract-all-files.zeek     username@192.168.56.201:~/traffic
+scp     extract-all-files.zeek     champuser@10.2.10.210:~/traffic
 ```
 One final thing before moving to work with Zeek! On your Linux system, edit your .bashrc file:
 ```

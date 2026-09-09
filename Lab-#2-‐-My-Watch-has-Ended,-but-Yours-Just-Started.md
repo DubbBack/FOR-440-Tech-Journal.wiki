@@ -1,19 +1,19 @@
 # Part #1 - Installing Zeek  
-### In this part of the lab we will be installing Zeek on our ubuntu Linux systems. The easiest to copy and paste instructions would be to use your Kali system and SSH into your Linux system.  
+### In this part of the lab we will be installing Zeek on our ubuntu Linux systems. The easiest to copy and paste instructions would be to use your Kali system and SSH into your Ubuntu system.  
 ### This can be done as:  
 ssh username@10.2.10.210  
 
-NOTE: The rest of the instructions below assumes you will be using your Kali system to run commands on your Linux system through SSH.
-Now, on your Linux system, run the commands below (the commands can also be found [here](https://docs.zeek.org/en/current/install.html)).
+NOTE: The rest of the instructions below assumes you will be using your Kali system to run commands on your Ubuntu system through SSH.
+Now, on your Ubuntu system, run the commands below (the commands can also be found [here](https://docs.zeek.org/en/current/install.html)).
 ```
 echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_22.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list  
 curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_22.04/Release.key | gpg --dearmor | sudo tee  /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null  
 sudo apt update  
 sudo apt install zeek-6.0  
 ```
-Now on your Linux system, create a traffic directory and then copy the given Zeek script file to it from your Kali system. The steps to do that can be seen below:
+Now on your Ubuntu system, create a traffic directory and then copy the given Zeek script file to it from your Kali system. The steps to do that can be seen below:
 
-Using your Linux system: Create a directory for our testing
+Using your Ubuntu system: Create a directory for our testing
 ```
 mkdir ~/traffic
 ```

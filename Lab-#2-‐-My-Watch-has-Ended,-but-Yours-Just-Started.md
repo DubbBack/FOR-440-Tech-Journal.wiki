@@ -50,6 +50,7 @@ Downloading the SysInternal suite
 After completing the steps above, make sure to stop your Zeek traffic capture by pressing “Ctrl+c” on your keyboard.  
 
 ## Deliverable #2.1 – Run the Linux ‘file’ command against the goad.pcap file and provide a screenshot of the result.  
+<img width="875" height="91" alt="image" src="https://github.com/user-attachments/assets/dfcc2390-7f82-4c61-a642-ccc457f7bfa3" />  
 
 Now let's move on to analyzing the traffic within the Pcap file that we captured using Zeek and then checking what results we get.  
 

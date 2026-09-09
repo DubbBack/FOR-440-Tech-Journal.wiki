@@ -184,4 +184,4 @@ In this part of the lab, you are required to download Zui from [here](https://ww
 
 ## Deliverable #7.2 – Find a way to apply filters based on smb and find which null session connection was attempted to a domain not an IP address.
 
-##Deliverable #7.3 – Find a way to apply filters based on http and find all the files that were downloaded and had the user-agent “WinHTTP loader/1.0”.  
+## Deliverable #7.3 – Find a way to apply filters based on http and find all the files that were downloaded and had the user-agent “WinHTTP loader/1.0”.  

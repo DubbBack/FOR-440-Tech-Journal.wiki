@@ -35,6 +35,7 @@ Then exit your favorite editor and:
 source ~/.bashrc
 ```
 ## Deliverable #1.1 – Show the version number of Zeek after installing it on your Linux system
+<img width="336" height="92" alt="image" src="https://github.com/user-attachments/assets/096ebb07-49ea-4f2a-9a5c-579dae041f70" />  
 
 # Part #2 – Capturing and Analyzing Network Traffic  
 ### Let us start our journey with Zeek by first capturing network traffic. This can be done using the following command. You can determine the interface using ifconfig command:  

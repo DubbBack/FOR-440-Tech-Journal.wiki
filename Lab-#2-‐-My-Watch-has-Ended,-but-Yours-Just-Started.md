@@ -1,5 +1,7 @@
 # Part #1 - Installing Zeek  
 ### In this part of the lab we will be installing Zeek on our ubuntu Linux systems. The easiest to copy and paste instructions would be to use your Kali system and SSH into your Ubuntu system.  
+Kali Login:  
+Username and password are kali  
 ### This can be done as:  
 ssh username@10.2.10.210  
 
